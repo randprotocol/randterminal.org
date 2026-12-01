@@ -22,7 +22,7 @@
     "@lezer/highlight": "^1.2.5",
     "@replit/codemirror-lang-solidity": "^6.0.2",
     "codemirror": "^6.0.2",
-    "next": "^15.5.25",
+    "next": "^15.5.29",
     "react": "^19.3.0",
     "react-dom": "^19.3.0"
   },
@@ -35,5 +35,8 @@
     "tailwindcss": "^4.3.3",
     "typescript": "^5.9.3",
     "vitest": "^5.0.1"
+  },
+  "overrides": {
+    "postcss": "^8.5.34"
   }
 }
